@@ -8,7 +8,7 @@ name = "Start"
 
 [[main]]
 weight = 2
-url = "https://basar.fv-wiesenstrasse.de"
+url = "https://events.fv-wiesenstrasse.de/basar2027/"
 name = "Kindersachen-Basar"
   
 [[main]]
